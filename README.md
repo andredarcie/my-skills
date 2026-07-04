@@ -1,24 +1,31 @@
-# My Prompts
+# My Skills
 
-Prompts diretos para desenvolvimento de software, arquitetura e boas práticas.
+Reusable [Agent Skills](https://claude.com/claude-code) for code review — built for **Claude Code**, and compatible with **Codex** and **OpenCode**.
 
-## Categorias
+## Skills
 
-| Pasta | Conteúdo |
-|-------|----------|
-| [`dev/`](dev/) | Code review, refatoração, debugging, testes |
-| [`architecture/`](architecture/) | Design de sistemas, decisões técnicas, trade-offs |
-| [`best-practices/`](best-practices/) | Patterns, clean code, segurança, performance |
+| Skill | Description |
+|-------|-------------|
+| [`code-review/`](code-review/SKILL.md) | Critical, objective code review from a diff |
+| [`dotnet-backend/`](dotnet-backend/SKILL.md) | .NET backend review (Web API / Clean Architecture) against architecture and clean-code conventions |
+| [`ef-core-sqlserver/`](ef-core-sqlserver/SKILL.md) | Database best practices for EF Core + SQL Server (schema, indexes, migrations, performance) |
+| [`kafka-idempotency/`](kafka-idempotency/SKILL.md) | Safe idempotency for Kafka consumers/producers in .NET (BackgroundService, per-message DI scope, dedup with EF Core, offset after persist, Outbox) |
 
-## Como usar
+## Install
 
-1. Navegue até a categoria desejada
-2. Abra o prompt no GitHub Pages
-3. Clique em **Copiar** e cole no seu LLM preferido
+Step-by-step guides per tool:
 
-## Convenções
+- [**Claude Code**](install/claude-code.md) — copy the folders into `~/.claude/skills/`
+- [**Codex**](install/codex.md) — copy the folders into `~/.agents/skills/` (same `SKILL.md` format)
+- [**OpenCode**](install/opencode.md) — copy each `SKILL.md` into `~/.config/opencode/commands/`
 
-- Prompts em blocos de código para facilitar a cópia
-- Nomes de arquivo descritivos em `kebab-case`
-- Um prompt por arquivo, com contexto mínimo necessário
-- Foco em output acionável, sem fluff
+Once installed, trigger a skill by describing the task, or invoke it directly: `/code-review`, `/dotnet-backend`, `/ef-core-sqlserver`, `/kafka-idempotency`.
+
+## Conventions
+
+- One skill per folder, with a `SKILL.md` in the Claude Code format
+- Names in `kebab-case`
+- `description` written as a trigger: it describes *when* to use the skill
+- Focused on actionable output, no fluff
+
+See [`CLAUDE.md`](CLAUDE.md) for the authoring rules of this repo.
