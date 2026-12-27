@@ -63,3 +63,7 @@ ffmpeg -v error -xerror -i EPISODE/final.mp4 -f null -
 Compare the final video with every rank in the audit. Check the start, middle and end of each entry for active, correctly matched gameplay, frozen frames, loops and edition credits. Confirm each comment explains a sourced achievement and why it mattered. Check tie markers, long titles, percentage bars and subtitle timing. Listen through the final mix, including all language changes and the full closing line.
 
 Publish only when explicitly requested for this episode. Use the requested accounts and networks, original vertical framing, a legible cover frame, accurate synthetic-media disclosures and the required credits. Check for existing uploads before retrying. Verify each public link and distinguish pending review from live posts.
+
+Export the vertical cover after the opening animation settles, with the full title and all three game boxes visible. Record its timestamp. Upload the image where supported or select the matching frame in the cover picker. Check the profile crop before publishing.
+
+After processing, inspect the actual thumbnail in each public profile grid with autoplay inactive. Compare it with the exported cover. If a platform chose a different frame, edit the existing post and verify the grid again. On YouTube, check the published Short's details in Studio for a thumbnail upload control even if it was missing during upload. Preserve the original link and engagement. Report any unresolved mismatch or unavailable verification.
