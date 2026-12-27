@@ -22,14 +22,14 @@ cd my-skills
 
 ```bash
 mkdir -p ~/.claude/skills
-cp -r code-review dotnet-backend ef-core-sqlserver kafka-idempotency ~/.claude/skills/
+cp -r code-review dotnet-backend ef-core-sqlserver kafka-idempotency openvgd-video ~/.claude/skills/
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
 New-Item -ItemType Directory -Force ~\.claude\skills | Out-Null
-Copy-Item -Recurse code-review, dotnet-backend, ef-core-sqlserver, kafka-idempotency ~\.claude\skills\
+Copy-Item -Recurse code-review, dotnet-backend, ef-core-sqlserver, kafka-idempotency, openvgd-video ~\.claude\skills\
 ```
 
 For **project** scope, change the destination to `<your-project>/.claude/skills/`. To install a single skill, copy only its folder (e.g. `cp -r code-review ~/.claude/skills/`).
@@ -39,4 +39,4 @@ For **project** scope, change the destination to `<your-project>/.claude/skills/
 Run `claude` in your project. Skills are detected automatically — type `/` to see them.
 
 - **By trigger:** just describe the task (e.g. *"review this diff"*) — Claude loads the skill when the `description` matches.
-- **Directly:** invoke by name — `/code-review`, `/dotnet-backend`, `/ef-core-sqlserver`, or `/kafka-idempotency` — and paste the diff/code to review.
+- **Directly:** invoke by name — `/code-review`, `/dotnet-backend`, `/ef-core-sqlserver`, `/kafka-idempotency`, or `/openvgd-video` — and provide the diff or OpenVGD list URL.

@@ -22,14 +22,14 @@ cd my-skills
 
 ```bash
 mkdir -p ~/.agents/skills
-cp -r code-review dotnet-backend ef-core-sqlserver kafka-idempotency ~/.agents/skills/
+cp -r code-review dotnet-backend ef-core-sqlserver kafka-idempotency openvgd-video ~/.agents/skills/
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
 New-Item -ItemType Directory -Force ~\.agents\skills | Out-Null
-Copy-Item -Recurse code-review, dotnet-backend, ef-core-sqlserver, kafka-idempotency ~\.agents\skills\
+Copy-Item -Recurse code-review, dotnet-backend, ef-core-sqlserver, kafka-idempotency, openvgd-video ~\.agents\skills\
 ```
 
 For **project** scope, change the destination to `<your-project>/.agents/skills/`.

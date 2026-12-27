@@ -20,20 +20,24 @@ cd my-skills
 
 ```bash
 mkdir -p ~/.config/opencode/commands
-for s in code-review dotnet-backend ef-core-sqlserver kafka-idempotency; do
+for s in code-review dotnet-backend ef-core-sqlserver kafka-idempotency openvgd-video; do
   cp "$s/SKILL.md" ~/.config/opencode/commands/"$s".md
 done
+cp -r openvgd-video ~/.config/opencode/
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
 New-Item -ItemType Directory -Force ~\.config\opencode\commands | Out-Null
-foreach ($s in 'code-review','dotnet-backend','ef-core-sqlserver','kafka-idempotency') {
+foreach ($s in 'code-review','dotnet-backend','ef-core-sqlserver','kafka-idempotency','openvgd-video') {
   Copy-Item "$s\SKILL.md" ~\.config\opencode\commands\"$s.md"
 }
+Copy-Item -Recurse openvgd-video ~\.config\opencode\
 ```
 
 ## 4. Use it
 
-Invoke with `/code-review`, `/dotnet-backend`, `/ef-core-sqlserver`, or `/kafka-idempotency`. OpenCode reads the `description` frontmatter field; the `name` field is ignored (the command name comes from the filename).
+Invoke with `/code-review`, `/dotnet-backend`, `/ef-core-sqlserver`, `/kafka-idempotency`, or `/openvgd-video`. OpenCode reads the `description` frontmatter field; the `name` field is ignored (the command name comes from the filename).
+
+For the video command, use the sibling folder `../openvgd-video` relative to the commands directory as the skill directory for scripts.

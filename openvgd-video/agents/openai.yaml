@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open Video Game Data"
+  short_description: "Produce narrated vertical game rankings from OpenVGD"
+  default_prompt: "Use $openvgd-video to make a Brazilian Portuguese Top 15 short from this Open Video Game Data list."
